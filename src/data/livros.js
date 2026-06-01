@@ -1,13 +1,17 @@
+
 // Literatura Brasileira //
 export const livros = [
   {
+    capa: "/capas/literatura.png",
   titulo: "Dom Casmurro",
   autor: "Machado de Assis",
   cor: "livro-roxo",
   sinopse: "Cada página estudada também é uma memória construída."
+  
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Memórias Póstumas de Brás Cubas",
   autor: "Machado de Assis",
   cor: "livro-azul",
@@ -15,6 +19,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Quincas Borba",
   autor: "Machado de Assis",
   cor: "livro-verde",
@@ -22,6 +27,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "O Alienista",
   autor: "Machado de Assis",
   cor: "livro-amarelo",
@@ -29,6 +35,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Iracema",
   autor: "José de Alencar",
   cor: "livro-vermelho",
@@ -36,6 +43,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Senhora",
   autor: "José de Alencar",
   cor: "livro-roxo",
@@ -43,6 +51,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "O Guarani",
   autor: "José de Alencar",
   cor: "livro-azul",
@@ -50,6 +59,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Vidas Secas",
   autor: "Graciliano Ramos",
   cor: "livro-marrom",
@@ -57,6 +67,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "São Bernardo",
   autor: "Graciliano Ramos",
   cor: "livro-verde",
@@ -64,6 +75,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Capitães da Areia",
   autor: "Jorge Amado",
   cor: "livro-amarelo",
@@ -71,6 +83,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Gabriela, Cravo e Canela",
   autor: "Jorge Amado",
   cor: "livro-vermelho",
@@ -78,6 +91,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Dona Flor e Seus Dois Maridos",
   autor: "Jorge Amado",
   cor: "livro-laranja",
@@ -85,6 +99,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Tieta do Agreste",
   autor: "Jorge Amado",
   cor: "livro-rosa",
@@ -92,6 +107,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "A Hora da Estrela",
   autor: "Clarice Lispector",
   cor: "livro-roxo",
@@ -99,6 +115,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Perto do Coração Selvagem",
   autor: "Clarice Lispector",
   cor: "livro-azul",
@@ -106,6 +123,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Laços de Família",
   autor: "Clarice Lispector",
   cor: "livro-verde",
@@ -113,6 +131,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Grande Sertão: Veredas",
   autor: "João Guimarães Rosa",
   cor: "livro-marrom",
@@ -120,6 +139,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Sagarana",
   autor: "João Guimarães Rosa",
   cor: "livro-amarelo",
@@ -127,6 +147,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "O Cortiço",
   autor: "Aluísio Azevedo",
   cor: "livro-vermelho",
@@ -134,6 +155,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Casa de Pensão",
   autor: "Aluísio Azevedo",
   cor: "livro-laranja",
@@ -141,6 +163,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Triste Fim de Policarpo Quaresma",
   autor: "Lima Barreto",
   cor: "livro-roxo",
@@ -148,6 +171,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Clara dos Anjos",
   autor: "Lima Barreto",
   cor: "livro-rosa",
@@ -155,6 +179,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "O Quinze",
   autor: "Rachel de Queiroz",
   cor: "livro-marrom",
@@ -162,6 +187,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "As Três Marias",
   autor: "Rachel de Queiroz",
   cor: "livro-azul",
@@ -169,49 +195,17 @@ export const livros = [
 },
 
 {
+  capa: "/capas/literatura.png",
   titulo: "Menino de Engenho",
   autor: "José Lins do Rego",
   cor: "livro-verde",
   sinopse: "As memórias da infância retratadas com sensibilidade e nostalgia."
 },
 
-{
-  titulo: "Fogo Morto",
-  autor: "José Lins do Rego",
-  cor: "livro-vermelho",
-  sinopse: "O declínio dos engenhos contado através de personagens marcantes."
-},
-
-{
-  titulo: "Macunaíma",
-  autor: "Mário de Andrade",
-  cor: "livro-amarelo",
-  sinopse: "Uma aventura irreverente que explora a identidade brasileira."
-},
-
-{
-  titulo: "Pauliceia Desvairada",
-  autor: "Mário de Andrade",
-  cor: "livro-roxo",
-  sinopse: "A modernidade ganha voz em poemas cheios de inovação."
-},
-
-{
-  titulo: "Claro Enigma",
-  autor: "Carlos Drummond de Andrade",
-  cor: "livro-azul",
-  sinopse: "Versos que refletem os mistérios da vida e da condição humana."
-},
-
-{
-  titulo: "Lira dos Vinte Anos",
-  autor: "Álvares de Azevedo",
-  cor: "livro-preto",
-  sinopse: "Poemas intensos sobre amor, sonhos e juventude."
-},
 
 // Fantasia //
 {
+  capa: "/capas/fantasia.png",
   titulo: "Harry Potter e a Pedra Filosofal",
   autor: "J.K. Rowling",
   cor: "livro-vermelho",
@@ -219,6 +213,7 @@ export const livros = [
 },
 
 {
+    capa: "/capas/fantasia.png",
   titulo: "O Hobbit",
   autor: "J.R.R. Tolkien",
   cor: "livro-verde",
@@ -226,6 +221,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "O Senhor dos Anéis: A Sociedade do Anel",
   autor: "J.R.R. Tolkien",
   cor: "livro-roxo",
@@ -233,6 +229,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "As Crônicas de Nárnia",
   autor: "C.S. Lewis",
   cor: "livro-azul",
@@ -240,6 +237,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "Percy Jackson e o Ladrão de Raios",
   autor: "Rick Riordan",
   cor: "livro-amarelo",
@@ -248,6 +246,7 @@ export const livros = [
 
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "Eragon",
   autor: "Christopher Paolini",
   cor: "livro-verde",
@@ -255,6 +254,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "A Bússola de Ouro",
   autor: "Philip Pullman",
   cor: "livro-roxo",
@@ -262,6 +262,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "Mistborn: O Império Final",
   autor: "Brandon Sanderson",
   cor: "livro-preto",
@@ -269,6 +270,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "Elantris",
   autor: "Brandon Sanderson",
   cor: "livro-prata",
@@ -276,6 +278,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "A Guerra dos Tronos",
   autor: "George R.R. Martin",
   cor: "livro-vermelho",
@@ -283,6 +286,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "O Último Desejo",
   autor: "Andrzej Sapkowski",
   cor: "livro-cinza",
@@ -290,6 +294,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "A Espada do Destino",
   autor: "Andrzej Sapkowski",
   cor: "livro-azul",
@@ -297,6 +302,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "O Feiticeiro de Terramar",
   autor: "Ursula K. Le Guin",
   cor: "livro-verde",
@@ -304,6 +310,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "Coraline",
   autor: "Neil Gaiman",
   cor: "livro-roxo",
@@ -311,6 +318,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "Stardust",
   autor: "Neil Gaiman",
   cor: "livro-amarelo",
@@ -318,6 +326,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "A Princesa Prometida",
   autor: "William Goldman",
   cor: "livro-rosa",
@@ -325,6 +334,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "A Canção do Leão",
   autor: "Tamora Pierce",
   cor: "livro-laranja",
@@ -332,6 +342,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "Filhos de Sangue e Osso",
   autor: "Tomi Adeyemi",
   cor: "livro-vermelho",
@@ -339,6 +350,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/fantasia.png",
   titulo: "O Priorado da Laranjeira",
   autor: "Samantha Shannon",
   cor: "livro-verde",
@@ -346,6 +358,7 @@ export const livros = [
 },
 // Ficção Científica
 {
+  capa: "/capas/ficcao.png",
   titulo: "Duna",
   autor: "Frank Herbert",
   cor: "livro-dourado",
@@ -353,6 +366,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Fundação",
   autor: "Isaac Asimov",
   cor: "livro-azul",
@@ -360,6 +374,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Eu, Robô",
   autor: "Isaac Asimov",
   cor: "livro-prata",
@@ -367,6 +382,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "O Fim da Eternidade",
   autor: "Isaac Asimov",
   cor: "livro-roxo",
@@ -374,6 +390,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Neuromancer",
   autor: "William Gibson",
   cor: "livro-ciano",
@@ -381,6 +398,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Androides Sonham com Ovelhas Elétricas?",
   autor: "Philip K. Dick",
   cor: "livro-verde",
@@ -388,6 +406,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Blade Runner",
   autor: "Philip K. Dick",
   cor: "livro-vermelho",
@@ -395,6 +414,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "A Máquina do Tempo",
   autor: "H.G. Wells",
   cor: "livro-amarelo",
@@ -402,6 +422,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "A Guerra dos Mundos",
   autor: "H.G. Wells",
   cor: "livro-laranja",
@@ -409,6 +430,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Admirável Mundo Novo",
   autor: "Aldous Huxley",
   cor: "livro-roxo",
@@ -416,6 +438,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "1984",
   autor: "George Orwell",
   cor: "livro-cinza",
@@ -423,6 +446,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Fahrenheit 451",
   autor: "Ray Bradbury",
   cor: "livro-vermelho",
@@ -430,6 +454,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Crônicas Marcianas",
   autor: "Ray Bradbury",
   cor: "livro-laranja",
@@ -437,6 +462,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Encontro com Rama",
   autor: "Arthur C. Clarke",
   cor: "livro-prata",
@@ -444,6 +470,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "2001: Uma Odisseia no Espaço",
   autor: "Arthur C. Clarke",
   cor: "livro-azul",
@@ -451,6 +478,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Jogador Nº 1",
   autor: "Ernest Cline",
   cor: "livro-ciano",
@@ -458,6 +486,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Perdido em Marte",
   autor: "Andy Weir",
   cor: "livro-vermelho",
@@ -465,6 +494,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "Projeto Hail Mary",
   autor: "Andy Weir",
   cor: "livro-amarelo",
@@ -472,6 +502,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "O Problema dos Três Corpos",
   autor: "Liu Cixin",
   cor: "livro-verde",
@@ -479,6 +510,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/ficcao.png",
   titulo: "A Floresta Sombria",
   autor: "Liu Cixin",
   cor: "livro-preto",
@@ -486,6 +518,7 @@ export const livros = [
 },
 // Romance
 {
+  capa: "/capas/romance.png",
   titulo: "Orgulho e Preconceito",
   autor: "Jane Austen",
   cor: "livro-rosa",
@@ -493,6 +526,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Como Eu Era Antes de Você",
   autor: "Jojo Moyes",
   cor: "livro-vermelho",
@@ -500,6 +534,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "A Culpa é das Estrelas",
   autor: "John Green",
   cor: "livro-azul",
@@ -507,6 +542,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "O Morro dos Ventos Uivantes",
   autor: "Emily Brontë",
   cor: "livro-roxo",
@@ -514,6 +550,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Jane Eyre",
   autor: "Charlotte Brontë",
   cor: "livro-verde",
@@ -521,6 +558,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Um Dia",
   autor: "David Nicholls",
   cor: "livro-amarelo",
@@ -528,6 +566,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "O Diário de Uma Paixão",
   autor: "Nicholas Sparks",
   cor: "livro-rosa",
@@ -535,6 +574,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Querido John",
   autor: "Nicholas Sparks",
   cor: "livro-vermelho",
@@ -542,6 +582,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Um Amor para Recordar",
   autor: "Nicholas Sparks",
   cor: "livro-laranja",
@@ -549,6 +590,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "A Última Música",
   autor: "Nicholas Sparks",
   cor: "livro-azul",
@@ -556,6 +598,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Anna e o Beijo Francês",
   autor: "Stephanie Perkins",
   cor: "livro-amarelo",
@@ -563,6 +606,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Eleanor & Park",
   autor: "Rainbow Rowell",
   cor: "livro-verde",
@@ -570,6 +614,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Vermelho, Branco e Sangue Azul",
   autor: "Casey McQuiston",
   cor: "livro-vermelho",
@@ -577,6 +622,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Teto para Dois",
   autor: "Beth O'Leary",
   cor: "livro-roxo",
@@ -584,6 +630,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Os Sete Maridos de Evelyn Hugo",
   autor: "Taylor Jenkins Reid",
   cor: "livro-dourado",
@@ -591,6 +638,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "É Assim que Acaba",
   autor: "Colleen Hoover",
   cor: "livro-rosa",
@@ -598,6 +646,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "É Assim que Começa",
   autor: "Colleen Hoover",
   cor: "livro-ciano",
@@ -605,6 +654,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Todas as Suas Imperfeições",
   autor: "Colleen Hoover",
   cor: "livro-roxo",
@@ -612,6 +662,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "A Hipótese do Amor",
   autor: "Ali Hazelwood",
   cor: "livro-verde",
@@ -619,6 +670,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/romance.png",
   titulo: "Beach Read",
   autor: "Emily Henry",
   cor: "livro-laranja",
@@ -626,6 +678,7 @@ export const livros = [
 },
 // Mistério
 {
+  capa: "/capas/misterio.png",
   titulo: "Assassinato no Expresso do Oriente",
   autor: "Agatha Christie",
   cor: "livro-vermelho",
@@ -633,6 +686,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "E Não Sobrou Nenhum",
   autor: "Agatha Christie",
   cor: "livro-preto",
@@ -640,6 +694,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "Morte no Nilo",
   autor: "Agatha Christie",
   cor: "livro-azul",
@@ -647,6 +702,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "O Assassinato de Roger Ackroyd",
   autor: "Agatha Christie",
   cor: "livro-roxo",
@@ -654,6 +710,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "O Código Da Vinci",
   autor: "Dan Brown",
   cor: "livro-dourado",
@@ -661,6 +718,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "Anjos e Demônios",
   autor: "Dan Brown",
   cor: "livro-vermelho",
@@ -668,6 +726,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "Inferno",
   autor: "Dan Brown",
   cor: "livro-laranja",
@@ -675,6 +734,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "A Garota no Trem",
   autor: "Paula Hawkins",
   cor: "livro-cinza",
@@ -682,6 +742,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "Garota Exemplar",
   autor: "Gillian Flynn",
   cor: "livro-roxo",
@@ -689,6 +750,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "Objetos Cortantes",
   autor: "Gillian Flynn",
   cor: "livro-vermelho",
@@ -696,6 +758,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "O Silêncio dos Inocentes",
   autor: "Thomas Harris",
   cor: "livro-preto",
@@ -703,6 +766,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "Dragão Vermelho",
   autor: "Thomas Harris",
   cor: "livro-vermelho",
@@ -710,6 +774,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "A Paciente Silenciosa",
   autor: "Alex Michaelides",
   cor: "livro-verde",
@@ -717,6 +782,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "Verity",
   autor: "Colleen Hoover",
   cor: "livro-roxo",
@@ -724,6 +790,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "O Homem de Giz",
   autor: "C.J. Tudor",
   cor: "livro-amarelo",
@@ -731,6 +798,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "A Mulher na Janela",
   autor: "A.J. Finn",
   cor: "livro-azul",
@@ -738,6 +806,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "Antes de Dormir",
   autor: "S.J. Watson",
   cor: "livro-ciano",
@@ -745,6 +814,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "A Verdade Sobre o Caso Harry Quebert",
   autor: "Joël Dicker",
   cor: "livro-marrom",
@@ -752,6 +822,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "O Chamado do Cuco",
   autor: "Robert Galbraith",
   cor: "livro-verde",
@@ -759,6 +830,7 @@ export const livros = [
 },
 
 {
+  capa: "/capas/misterio.png",
   titulo: "Os Homens que Não Amavam as Mulheres",
   autor: "Stieg Larsson",
   cor: "livro-preto",

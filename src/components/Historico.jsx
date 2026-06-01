@@ -1,4 +1,9 @@
-function Historico({ historico, avatarHistorico }) {
+function Historico({
+  historico,
+  avatarHistorico,
+  removerSessao,
+  limparHistorico,
+}) {
   return (
     <section className="historico">
       <div className="topo-historico">
@@ -17,6 +22,12 @@ function Historico({ historico, avatarHistorico }) {
 
       <h2 className="titulo-historico">📖 Estudos 📖</h2>
 
+      {historico.length > 0 && (
+        <button className="btn-limpar" onClick={limparHistorico}>
+          🗑 Limpar Histórico
+        </button>
+      )}
+
       {historico.length === 0 ? (
         <p className="vazio">Nenhuma sessão registrada ainda.</p>
       ) : (
@@ -31,6 +42,13 @@ function Historico({ historico, avatarHistorico }) {
             <p>📚 Livro ganho: {sessao.livro}</p>
             <p>⏱ Tempo: {sessao.tempo}</p>
             <p>📅 {sessao.data}</p>
+
+            <button
+              className="btn-excluir"
+              onClick={() => removerSessao(sessao.id)}
+            >
+              🗑 Remover sessão
+            </button>
           </div>
         ))
       )}

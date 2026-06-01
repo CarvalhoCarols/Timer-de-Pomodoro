@@ -8,6 +8,7 @@ import Timer from "./components/Timer.jsx";
 import Historico from "./components/Historico.jsx";
 import Biblioteca from "./components/Biblioteca.jsx";
 import Conquistas from "./components/Conquistas.jsx";
+import Estatisticas from "./components/Estatisticas.jsx";
 
 import { livros } from "./data/livros.js";
 
@@ -61,6 +62,26 @@ function App() {
     return salvo ? JSON.parse(salvo) : [];
   });
 
+  useEffect(() => {
+    localStorage.setItem("historicoPomodoro", JSON.stringify(historico));
+  }, [historico]);
+
+  useEffect(() => {
+    let intervalo;
+
+    if (rodando && tempo > 0) {
+      intervalo = setInterval(() => {
+        setTempo((anterior) => anterior - 1);
+      }, 1000);
+    }
+
+    if (tempo === 0) {
+      finalizarSessao();
+    }
+
+    return () => clearInterval(intervalo);
+  }, [rodando, tempo]);
+
   function dividirEmPrateleiras(lista, tamanho) {
     const prateleiras = [];
 
@@ -85,29 +106,9 @@ function App() {
     if (conquista.tipo === "minutos") {
       return historico.length * 25 >= conquista.requisito;
     }
-    
+
     return false;
   }
-
-  useEffect(() => {
-    localStorage.setItem("historicoPomodoro", JSON.stringify(historico));
-  }, [historico]);
-
-  useEffect(() => {
-    let intervalo;
-
-    if (rodando && tempo > 0) {
-      intervalo = setInterval(() => {
-        setTempo((anterior) => anterior - 1);
-      }, 1000);
-    }
-
-    if (tempo === 0) {
-      finalizarSessao();
-    }
-
-    return () => clearInterval(intervalo);
-  }, [rodando, tempo]);
 
   function formatarTempo() {
     const minutos = Math.floor(tempo / 60);
@@ -127,7 +128,20 @@ function App() {
   function finalizarSessao() {
     setRodando(false);
 
-    const livroGanho = livros[historico.length % livros.length];
+    const livrosDesbloqueados = historico.map(
+  (sessao) => sessao.livro
+);
+
+const livrosDisponiveis = livros.filter(
+  (livro) => !livrosDesbloqueados.includes(livro.titulo)
+);
+
+if (livrosDisponiveis.length === 0) {
+  return;
+}
+
+const livroGanho =
+  livros[Math.floor(Math.random() * livros.length)];
 
     const novaSessao = {
       id: Date.now(),
@@ -145,6 +159,21 @@ function App() {
     finalizarSessao();
   }
 
+  function removerSessao(id) {
+    const novoHistorico = historico.filter((sessao) => sessao.id !== id);
+    setHistorico(novoHistorico);
+  }
+
+  function limparHistorico() {
+    const confirmar = window.confirm(
+      "Tem certeza que deseja apagar todo o histórico?"
+    );
+
+    if (confirmar) {
+      setHistorico([]);
+    }
+  }
+
   return (
     <main className="app">
       <section className="container">
@@ -157,25 +186,33 @@ function App() {
           <button onClick={() => setPagina("historico")}>Histórico</button>
           <button onClick={() => setPagina("biblioteca")}>Biblioteca</button>
           <button onClick={() => setPagina("conquistas")}>Conquistas</button>
+          <button onClick={() => setPagina("estatisticas")}>
+            Estatísticas
+          </button>
         </div>
 
         {pagina === "timer" && (
-  <Timer
-    usaesse={usaesse}
-    tempo={tempo}
-    rodando={rodando}
-    setRodando={setRodando}
-    materia={materia}
-    setMateria={setMateria}
-    historico={historico}
-    formatarTempo={formatarTempo}
-    reiniciar={reiniciar}
-    simularSessao={simularSessao}
-  />
-)}
+          <Timer
+            usaesse={usaesse}
+            tempo={tempo}
+            rodando={rodando}
+            setRodando={setRodando}
+            materia={materia}
+            setMateria={setMateria}
+            historico={historico}
+            formatarTempo={formatarTempo}
+            reiniciar={reiniciar}
+            simularSessao={simularSessao}
+          />
+        )}
 
         {pagina === "historico" && (
-          <Historico historico={historico} avatarHistorico={avatarHistorico} />
+          <Historico
+            historico={historico}
+            avatarHistorico={avatarHistorico}
+            removerSessao={removerSessao}
+            limparHistorico={limparHistorico}
+          />
         )}
 
         {pagina === "biblioteca" && (
@@ -190,6 +227,14 @@ function App() {
 
         {pagina === "conquistas" && (
           <Conquistas
+            conquistas={conquistas}
+            conquistaDesbloqueada={conquistaDesbloqueada}
+          />
+        )}
+
+        {pagina === "estatisticas" && (
+          <Estatisticas
+            historico={historico}
             conquistas={conquistas}
             conquistaDesbloqueada={conquistaDesbloqueada}
           />

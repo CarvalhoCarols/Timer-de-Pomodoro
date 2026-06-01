@@ -29,9 +29,10 @@ function Biblioteca({
             </h3>
 
             <div className="livros-prateleira">
-              {prateleira.map((livro, index) => {
-                const indiceLivro = numeroPrateleira * 5 + index;
-                const desbloqueado = indiceLivro < historico.length;
+              {prateleira.map((livro) => {
+                const desbloqueado = historico.some(
+                  (sessao) => sessao.livro === livro.titulo
+                );
 
                 return (
                   <button
@@ -39,9 +40,19 @@ function Biblioteca({
                     className={`livro ${livro.cor} ${
                       desbloqueado ? "desbloqueado" : "bloqueado"
                     }`}
-                    onClick={() => desbloqueado && setLivroSelecionado(livro)}
+                    onClick={() =>
+                      desbloqueado && setLivroSelecionado(livro)
+                    }
                   >
-                    <span>{desbloqueado ? livro.titulo : "???"}</span>
+                    {livro.capa ? (
+  <img
+    src={livro.capa}
+    alt={desbloqueado ? livro.titulo : "Livro bloqueado"}
+    className="capa-mini"
+  />
+) : (
+  <span>{desbloqueado ? livro.titulo : "???"}</span>
+)}
                   </button>
                 );
               })}
@@ -61,7 +72,11 @@ function Biblioteca({
             </button>
 
             <div className={`capa-popup ${livroSelecionado.cor}`}>
-              <span>{livroSelecionado.titulo}</span>
+              <img
+                src={livroSelecionado.capa || "/capas/literatura.jpg"}
+                alt={livroSelecionado.titulo}
+                className="capa-livro"
+              />
             </div>
 
             <div className="info-popup">

@@ -699,3 +699,199 @@ body {
     display: none;
   }
 }
+
+/*ESTATISTICAS */
+.grafico-progresso {
+  margin-top: 25px;
+  background: linear-gradient(135deg, #fff1f9, #f1dcff);
+  border: 3px solid #c67dff;
+  border-radius: 25px;
+  padding: 22px;
+}
+
+.grafico-progresso h3 {
+  color: #4b1768;
+  margin-bottom: 18px;
+}
+
+.linha-grafico {
+  display: grid;
+  grid-template-columns: 110px 1fr 30px;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.dia-grafico {
+  font-weight: bold;
+  color: #7a31b3;
+  text-align: left;
+  font-size: 14px;
+}
+
+.barra-fundo {
+  height: 18px;
+  background: #f7d8ff;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 2px solid #c67dff;
+}
+
+.barra-preenchida {
+  height: 100%;
+  background: linear-gradient(135deg, #ff9dcc, #b772ff);
+  border-radius: 999px;
+}
+
+.qtd-grafico {
+  font-weight: bold;
+  color: #4b1768;
+} 
+
+.estatisticas {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.45);
+  border: 4px solid #c67dff;
+  border-radius: 35px;
+  padding: 30px;
+  color: #2c123f;
+}
+
+.titulo-estatisticas {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.subtitulo-estatisticas {
+  font-weight: bold;
+  color: #7a31b3;
+  margin-bottom: 30px;
+}
+
+.cards-estatisticas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card-estatistica {
+  background: linear-gradient(135deg, #fff1f9, #e6c7ff);
+  border: 3px solid #c67dff;
+  border-radius: 25px;
+  padding: 22px;
+  box-shadow: 0 8px 20px rgba(122, 49, 179, 0.18);
+}
+
+.card-estatistica span {
+  font-size: 36px;
+}
+
+.card-estatistica h3 {
+  font-size: 34px;
+  color: #4b1768;
+  margin: 10px 0 5px;
+}
+
+.card-estatistica p {
+  font-weight: bold;
+  color: #7a31b3;
+}
+
+.ultimo-livro {
+  margin-top: 25px;
+  background: linear-gradient(135deg, #ffe4f4, #f1dcff);
+  border: 3px solid #c67dff;
+  border-radius: 25px;
+  padding: 22px;
+}
+
+.ultimo-livro h3 {
+  color: #4b1768;
+  margin-bottom: 8px;
+}
+
+.ultimo-livro p {
+  font-size: 22px;
+  font-weight: bold;
+  color: #7a31b3;
+}
+.capa-livro {
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+.livro {
+  width: 90px;
+  height: 130px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.capa-mini {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.livro-bloqueado {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.bloqueado {
+  opacity: 0.45;
+  filter: grayscale(1);
+  cursor: not-allowed;
+}
+.bloqueado {
+  opacity: 0.35;
+  filter: grayscale(100%);
+  cursor: not-allowed;
+}
+@media (max-width: 600px) {
+  .cards-estatisticas {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*LIMPAR / REMOVER HISTORICO */
+.btn-limpar,
+.btn-excluir {
+  border: none;
+  cursor: pointer;
+  border-radius: 15px;
+  padding: 10px 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-limpar {
+  background: #ff7fa8;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.btn-limpar:hover {
+  transform: scale(1.05);
+}
+
+.btn-excluir {
+  background: #ffe3ec;
+  color: #d93c73;
+  margin-top: 10px;
+}
+
+.btn-excluir:hover {
+  background: #ffd0de;
+}

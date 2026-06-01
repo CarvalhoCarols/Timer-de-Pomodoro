@@ -1,18 +1,45 @@
 function Narradora({ usaesse, historico }) {
-  const totalMinutos = historico.length * 25;
-  const horasEstudadas = Math.floor(totalMinutos / 60);
+  const totalSessoes = historico.length;
+  const totalMinutos = totalSessoes * 25;
+  const horas = Math.floor(totalMinutos / 60);
+  const minutos = totalMinutos % 60;
   const minutosParaLivro = 60 - (totalMinutos % 60);
+  const ultimoLivro = historico.length > 0 ? historico[0].livro : null;
 
   function mensagemNarradora() {
-    if (historico.length === 0) {
-      return "Carol, sua biblioteca está esperando a primeira página dessa jornada.";
+    if (totalSessoes === 0) {
+      return "Carol, sua biblioteca ainda está silenciosa. Comece a primeira sessão e vamos acordar essas estantes.";
     }
 
     if (minutosParaLivro <= 10 && minutosParaLivro !== 60) {
-      return `Você está pertinho de descobrir um novo livro. Faltam só ${minutosParaLivro} min.`;
+      return `Tá quase! Faltam só ${minutosParaLivro} min para descobrir um novo livro. Não larga agora, hein.`;
     }
 
-    return `Carol, sua biblioteca cresceu. Você já acumulou ${horasEstudadas}h de estudo. Continue assim e um novo livro será descoberto.`;
+    if (totalSessoes === 1) {
+      return `Primeira sessão concluída! ${ultimoLivro} entrou para sua estante. O começo já virou história.`;
+    }
+
+    if (totalSessoes >= 100) {
+      return `Carol, você virou lenda da biblioteca. São ${totalSessoes} sessões e ${horas}h de estudo. Isso aqui já é reinado.`;
+    }
+
+    if (totalSessoes >= 50) {
+      return `Sua biblioteca está poderosa: ${totalSessoes} sessões concluídas. Cada livro aqui tem cheiro de esforço bonito.`;
+    }
+
+    if (totalSessoes >= 20) {
+      return `A coleção está crescendo lindamente. Você já estudou ${horas}h ${minutos}min e desbloqueou ${totalSessoes} livros.`;
+    }
+
+    if (totalSessoes >= 10) {
+      return `Você desbloqueou ${totalSessoes} livros. A estante já está começando a parecer uma biblioteca de respeito.`;
+    }
+
+    if (ultimoLivro) {
+      return `Seu último livro descoberto foi "${ultimoLivro}". Continue estudando para chamar o próximo para a estante.`;
+    }
+
+    return "Continue. Uma biblioteca inteira está sendo construída, sessão por sessão.";
   }
 
   return (
